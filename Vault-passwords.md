@@ -1,3 +1,5 @@
+### Vault password
+
 1. Create a new encrypted data file `ansible-vault create foo.yml`
 
 2. Editing encrypted files `ansible-vault edit foo.yml`
@@ -19,3 +21,7 @@
 `ansible-playbook site.yml --vault-password-file ~/.vault_pass.py`
 
 Speeding up vault operations with cryptography. `pip install cryptography`
+
+When you run a project with ansible you need to have vault_password file on instance. For example local or jenkins instance. 
+
+It's cool to generate some shell scripts which contains commands for encrypting/decrypting files.
