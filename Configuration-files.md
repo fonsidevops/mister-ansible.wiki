@@ -40,4 +40,22 @@ local_tmp = $HOME/.ansible/tmp
 
 log_path=/var/log/ansible.log - This behavior is not on by default. Note that ansible will, without this setting, record module arguments called to the syslog of managed machines. 
 
+module_lang = en_US.UTF-8
 
+hosts=*
+
+remote_user = root
+
+retry_files_enabled = False
+
+sudo_user=root
+
+vault_password_file = /path/to/vault_password_file
+
+become=True
+
+become_method=su
+
+become_user=root
+
+become_ask_pass=True
